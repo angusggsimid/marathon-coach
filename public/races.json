@@ -1,25 +1,6 @@
 {
-  "generatedAt": "2026-12-13T16:02:37.271Z",
+  "generatedAt": "2026-12-14T17:29:01.220Z",
   "races": [
-    {
-      "id": "zc-11355",
-      "name": "2025万载县首届半程马拉松赛",
-      "date": "2025-05-03",
-      "city": "宜春",
-      "province": "江西",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://zuicool.com/event/11355",
-      "_source": "zuicool-events",
-      "_sourceId": "11355",
-      "sources": [
-        "zuicool"
-      ]
-    },
     {
       "id": "zc-80489",
       "name": "石梁河有机鳙鱼・2025江苏东海海陵湖生态半程马拉松赛",
@@ -35,65 +16,6 @@
       "registrationUrl": "https://zuicool.com/event/80489",
       "_source": "zuicool-events",
       "_sourceId": "80489",
-      "sources": [
-        "zuicool"
-      ]
-    },
-    {
-      "id": "zc-66933",
-      "name": "2025库车马拉松",
-      "date": "2025-05-04",
-      "city": "阿克苏",
-      "province": "新疆",
-      "distances": [
-        "full",
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://zuicool.com/event/66933",
-      "_source": "zuicool-events",
-      "_sourceId": "66933",
-      "sources": [
-        "zuicool"
-      ]
-    },
-    {
-      "id": "zc-19199716",
-      "name": "2025布拉格马拉松",
-      "date": "2025-05-04",
-      "city": "布拉格",
-      "province": "捷克",
-      "distances": [
-        "full",
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://zuicool.com/event/19199716",
-      "_source": "zuicool-events",
-      "_sourceId": "19199716",
-      "sources": [
-        "zuicool"
-      ]
-    },
-    {
-      "id": "zc-14081543",
-      "name": "2025临沭半程马拉松",
-      "date": "2025-05-04",
-      "city": "临沂",
-      "province": "山东",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://zuicool.com/event/14081543",
-      "_source": "zuicool-events",
-      "_sourceId": "14081543",
       "sources": [
         "zuicool"
       ]
@@ -10275,26 +10197,6 @@
       ]
     },
     {
-      "id": "nr-256",
-      "name": "2026孝感马拉松",
-      "date": "2026-03-08",
-      "city": "孝感",
-      "province": "湖北",
-      "distances": [
-        "full",
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/256",
-      "_source": "nowrun",
-      "_sourceId": "256",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
       "id": "nr-130",
       "name": "2026宁海马拉松",
       "date": "2026-03-08",
@@ -10310,6 +10212,26 @@
       "registrationUrl": "https://www.nowrun.cn/race/130",
       "_source": "nowrun",
       "_sourceId": "130",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-256",
+      "name": "2026孝感马拉松",
+      "date": "2026-03-08",
+      "city": "孝感",
+      "province": "湖北",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/256",
+      "_source": "nowrun",
+      "_sourceId": "256",
       "sources": [
         "nowrun"
       ]
@@ -10712,11 +10634,11 @@
       ]
     },
     {
-      "id": "nr-420",
-      "name": "2026曲靖罗平花海马拉松",
+      "id": "nr-258",
+      "name": "2026远安马拉松",
       "date": "2026-03-15",
-      "city": "曲靖",
-      "province": "云南",
+      "city": "宜昌",
+      "province": "湖北",
       "distances": [
         "full",
         "half"
@@ -10724,9 +10646,9 @@
       "terrain": "flat",
       "label": null,
       "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/420",
+      "registrationUrl": "https://www.nowrun.cn/race/258",
       "_source": "nowrun",
-      "_sourceId": "420",
+      "_sourceId": "258",
       "sources": [
         "nowrun"
       ]
@@ -10747,26 +10669,6 @@
       "registrationUrl": "https://www.nowrun.cn/race/402",
       "_source": "nowrun",
       "_sourceId": "402",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
-      "id": "nr-258",
-      "name": "2026远安马拉松",
-      "date": "2026-03-15",
-      "city": "宜昌",
-      "province": "湖北",
-      "distances": [
-        "full",
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/258",
-      "_source": "nowrun",
-      "_sourceId": "258",
       "sources": [
         "nowrun"
       ]
@@ -10805,6 +10707,26 @@
       "registrationUrl": "https://www.nowrun.cn/race/377",
       "_source": "nowrun",
       "_sourceId": "377",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-420",
+      "name": "2026曲靖罗平花海马拉松",
+      "date": "2026-03-15",
+      "city": "曲靖",
+      "province": "云南",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/420",
+      "_source": "nowrun",
+      "_sourceId": "420",
       "sources": [
         "nowrun"
       ]
@@ -11388,25 +11310,6 @@
       ]
     },
     {
-      "id": "nr-133",
-      "name": "2026西湖半程马拉松",
-      "date": "2026-03-22",
-      "city": "杭州",
-      "province": "浙江",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/133",
-      "_source": "nowrun",
-      "_sourceId": "133",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
       "id": "nr-137",
       "name": "2026丽水马拉松",
       "date": "2026-03-22",
@@ -11422,6 +11325,25 @@
       "registrationUrl": "https://www.nowrun.cn/race/137",
       "_source": "nowrun",
       "_sourceId": "137",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-133",
+      "name": "2026西湖半程马拉松",
+      "date": "2026-03-22",
+      "city": "杭州",
+      "province": "浙江",
+      "distances": [
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/133",
+      "_source": "nowrun",
+      "_sourceId": "133",
       "sources": [
         "nowrun"
       ]
@@ -12144,25 +12066,6 @@
       ]
     },
     {
-      "id": "nr-302",
-      "name": "2026连南半程马拉松",
-      "date": "2026-03-29",
-      "city": "清远",
-      "province": "广东",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/302",
-      "_source": "nowrun",
-      "_sourceId": "302",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
       "id": "nr-25",
       "name": "2026石家庄马拉松",
       "date": "2026-03-29",
@@ -12183,21 +12086,20 @@
       ]
     },
     {
-      "id": "nr-361",
-      "name": "2026重庆垫江马拉松",
+      "id": "nr-302",
+      "name": "2026连南半程马拉松",
       "date": "2026-03-29",
-      "city": "垫江",
-      "province": "重庆",
+      "city": "清远",
+      "province": "广东",
       "distances": [
-        "full",
         "half"
       ],
       "terrain": "flat",
       "label": null,
       "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/361",
+      "registrationUrl": "https://www.nowrun.cn/race/302",
       "_source": "nowrun",
-      "_sourceId": "361",
+      "_sourceId": "302",
       "sources": [
         "nowrun"
       ]
@@ -12241,11 +12143,11 @@
       ]
     },
     {
-      "id": "nr-262",
-      "name": "2026咸宁马拉松",
+      "id": "nr-361",
+      "name": "2026重庆垫江马拉松",
       "date": "2026-03-29",
-      "city": "咸宁",
-      "province": "湖北",
+      "city": "垫江",
+      "province": "重庆",
       "distances": [
         "full",
         "half"
@@ -12253,9 +12155,9 @@
       "terrain": "flat",
       "label": null,
       "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/262",
+      "registrationUrl": "https://www.nowrun.cn/race/361",
       "_source": "nowrun",
-      "_sourceId": "262",
+      "_sourceId": "361",
       "sources": [
         "nowrun"
       ]
@@ -12280,11 +12182,11 @@
       ]
     },
     {
-      "id": "nr-110",
-      "name": "2026宿迁马拉松",
+      "id": "nr-262",
+      "name": "2026咸宁马拉松",
       "date": "2026-03-29",
-      "city": "宿迁",
-      "province": "江苏",
+      "city": "咸宁",
+      "province": "湖北",
       "distances": [
         "full",
         "half"
@@ -12292,9 +12194,9 @@
       "terrain": "flat",
       "label": null,
       "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/110",
+      "registrationUrl": "https://www.nowrun.cn/race/262",
       "_source": "nowrun",
-      "_sourceId": "110",
+      "_sourceId": "262",
       "sources": [
         "nowrun"
       ]
@@ -12320,6 +12222,26 @@
       ]
     },
     {
+      "id": "nr-110",
+      "name": "2026宿迁马拉松",
+      "date": "2026-03-29",
+      "city": "宿迁",
+      "province": "江苏",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/110",
+      "_source": "nowrun",
+      "_sourceId": "110",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
       "id": "nr-141",
       "name": "2026太湖图影马拉松",
       "date": "2026-03-29",
@@ -12335,6 +12257,25 @@
       "registrationUrl": "https://www.nowrun.cn/race/141",
       "_source": "nowrun",
       "_sourceId": "141",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-443",
+      "name": "2026汉中半程马拉松",
+      "date": "2026-03-29",
+      "city": "汉中",
+      "province": "陕西",
+      "distances": [
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/443",
+      "_source": "nowrun",
+      "_sourceId": "443",
       "sources": [
         "nowrun"
       ]
@@ -12373,25 +12314,6 @@
       "registrationUrl": "https://www.nowrun.cn/race/209",
       "_source": "nowrun",
       "_sourceId": "209",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
-      "id": "nr-443",
-      "name": "2026汉中半程马拉松",
-      "date": "2026-03-29",
-      "city": "汉中",
-      "province": "陕西",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/443",
-      "_source": "nowrun",
-      "_sourceId": "443",
       "sources": [
         "nowrun"
       ]
@@ -13159,6 +13081,25 @@
       ]
     },
     {
+      "id": "nr-112",
+      "name": "2026江阴半程马拉松",
+      "date": "2026-04-12",
+      "city": "无锡",
+      "province": "江苏",
+      "distances": [
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/112",
+      "_source": "nowrun",
+      "_sourceId": "112",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
       "id": "nr-113",
       "name": "2026淮安马拉松",
       "date": "2026-04-12",
@@ -13217,45 +13158,6 @@
       ]
     },
     {
-      "id": "nr-112",
-      "name": "2026江阴半程马拉松",
-      "date": "2026-04-12",
-      "city": "无锡",
-      "province": "江苏",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/112",
-      "_source": "nowrun",
-      "_sourceId": "112",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
-      "id": "nr-421",
-      "name": "2026芒市泼水节马拉松",
-      "date": "2026-04-12",
-      "city": "德宏州芒",
-      "province": "云南",
-      "distances": [
-        "full",
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/421",
-      "_source": "nowrun",
-      "_sourceId": "421",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
       "id": "nr-329",
       "name": "2026三江半程马拉松",
       "date": "2026-04-12",
@@ -13290,6 +13192,26 @@
       "registrationUrl": "https://www.nowrun.cn/race/330",
       "_source": "nowrun",
       "_sourceId": "330",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-421",
+      "name": "2026芒市泼水节马拉松",
+      "date": "2026-04-12",
+      "city": "德宏州芒",
+      "province": "云南",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/421",
+      "_source": "nowrun",
+      "_sourceId": "421",
       "sources": [
         "nowrun"
       ]
@@ -18098,6 +18020,26 @@
       ]
     },
     {
+      "id": "nr-245",
+      "name": "2026龙口马拉松",
+      "date": "2026-10-18",
+      "city": "烟台",
+      "province": "山东",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/245",
+      "_source": "nowrun",
+      "_sourceId": "245",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
       "id": "nr-248",
       "name": "2026日照马拉松",
       "date": "2026-10-18",
@@ -18212,26 +18154,6 @@
       "registrationUrl": "https://www.nowrun.cn/race/119",
       "_source": "nowrun",
       "_sourceId": "119",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
-      "id": "nr-245",
-      "name": "2026龙口马拉松",
-      "date": "2026-10-18",
-      "city": "烟台",
-      "province": "山东",
-      "distances": [
-        "full",
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/245",
-      "_source": "nowrun",
-      "_sourceId": "245",
       "sources": [
         "nowrun"
       ]
@@ -18757,25 +18679,6 @@
       ]
     },
     {
-      "id": "nr-231",
-      "name": "2026济宁太白湖半程马拉松",
-      "date": "2026-10-25",
-      "city": "济宁",
-      "province": "山东",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/231",
-      "_source": "nowrun",
-      "_sourceId": "231",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
       "id": "nr-194",
       "name": "2026泰宁半程马拉松",
       "date": "2026-10-25",
@@ -18790,6 +18693,25 @@
       "registrationUrl": "https://www.nowrun.cn/race/194",
       "_source": "nowrun",
       "_sourceId": "194",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-231",
+      "name": "2026济宁太白湖半程马拉松",
+      "date": "2026-10-25",
+      "city": "济宁",
+      "province": "山东",
+      "distances": [
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/231",
+      "_source": "nowrun",
+      "_sourceId": "231",
       "sources": [
         "nowrun"
       ]
@@ -18874,25 +18796,6 @@
       ]
     },
     {
-      "id": "nr-390",
-      "name": "2026中江半程马拉松",
-      "date": "2026-10-31",
-      "city": "德阳",
-      "province": "四川",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/390",
-      "_source": "nowrun",
-      "_sourceId": "390",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
       "id": "nr-70",
       "name": "2026丹东鸭绿江马拉松",
       "date": "2026-10-31",
@@ -18908,6 +18811,25 @@
       "registrationUrl": "https://www.nowrun.cn/race/70",
       "_source": "nowrun",
       "_sourceId": "70",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-390",
+      "name": "2026中江半程马拉松",
+      "date": "2026-10-31",
+      "city": "德阳",
+      "province": "四川",
+      "distances": [
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/390",
+      "_source": "nowrun",
+      "_sourceId": "390",
       "sources": [
         "nowrun"
       ]
@@ -18952,26 +18874,6 @@
       ]
     },
     {
-      "id": "nr-233",
-      "name": "2026淄博马拉松",
-      "date": "2026-10-31",
-      "city": "淄博",
-      "province": "山东",
-      "distances": [
-        "full",
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/233",
-      "_source": "nowrun",
-      "_sourceId": "233",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
       "id": "nr-72",
       "name": "2026葫芦岛马拉松",
       "date": "2026-10-31",
@@ -18987,6 +18889,26 @@
       "registrationUrl": "https://www.nowrun.cn/race/72",
       "_source": "nowrun",
       "_sourceId": "72",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-233",
+      "name": "2026淄博马拉松",
+      "date": "2026-10-31",
+      "city": "淄博",
+      "province": "山东",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/233",
+      "_source": "nowrun",
+      "_sourceId": "233",
       "sources": [
         "nowrun"
       ]
@@ -19510,6 +19432,26 @@
       ]
     },
     {
+      "id": "nr-287",
+      "name": "2026衡阳马拉松",
+      "date": "2026-11-01",
+      "city": "衡阳",
+      "province": "湖南",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/287",
+      "_source": "nowrun",
+      "_sourceId": "287",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
       "id": "nr-288",
       "name": "2026永州宁远九嶷山马拉松",
       "date": "2026-11-01",
@@ -19544,26 +19486,6 @@
       "registrationUrl": "https://www.nowrun.cn/race/338",
       "_source": "nowrun",
       "_sourceId": "338",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
-      "id": "nr-287",
-      "name": "2026衡阳马拉松",
-      "date": "2026-11-01",
-      "city": "衡阳",
-      "province": "湖南",
-      "distances": [
-        "full",
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/287",
-      "_source": "nowrun",
-      "_sourceId": "287",
       "sources": [
         "nowrun"
       ]
@@ -19662,6 +19584,7 @@
       "_source": "zuicool-events",
       "_sourceId": "82881",
       "sources": [
+        "marathonbm",
         "nowrun",
         "zuicool"
       ]
@@ -20174,25 +20097,6 @@
       ]
     },
     {
-      "id": "nr-450",
-      "name": "2026安康市半程马拉松",
-      "date": "2026-11-08",
-      "city": "安康",
-      "province": "陕西",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/450",
-      "_source": "nowrun",
-      "_sourceId": "450",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
       "id": "nr-417",
       "name": "2026黔东南香炉山马拉松",
       "date": "2026-11-08",
@@ -20208,6 +20112,25 @@
       "registrationUrl": "https://www.nowrun.cn/race/417",
       "_source": "nowrun",
       "_sourceId": "417",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-450",
+      "name": "2026安康市半程马拉松",
+      "date": "2026-11-08",
+      "city": "安康",
+      "province": "陕西",
+      "distances": [
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/450",
+      "_source": "nowrun",
+      "_sourceId": "450",
       "sources": [
         "nowrun"
       ]
@@ -21559,25 +21482,6 @@
       ]
     },
     {
-      "id": "nr-350",
-      "name": "2026陵水半程马拉松",
-      "date": "2026-11-29",
-      "city": "陵水黎族自治",
-      "province": "海南",
-      "distances": [
-        "half"
-      ],
-      "terrain": "flat",
-      "label": null,
-      "status": "closed",
-      "registrationUrl": "https://www.nowrun.cn/race/350",
-      "_source": "nowrun",
-      "_sourceId": "350",
-      "sources": [
-        "nowrun"
-      ]
-    },
-    {
       "id": "nr-222",
       "name": "2026婺源马拉松",
       "date": "2026-11-29",
@@ -21593,6 +21497,25 @@
       "registrationUrl": "https://www.nowrun.cn/race/222",
       "_source": "nowrun",
       "_sourceId": "222",
+      "sources": [
+        "nowrun"
+      ]
+    },
+    {
+      "id": "nr-350",
+      "name": "2026陵水半程马拉松",
+      "date": "2026-11-29",
+      "city": "陵水黎族自治",
+      "province": "海南",
+      "distances": [
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "closed",
+      "registrationUrl": "https://www.nowrun.cn/race/350",
+      "_source": "nowrun",
+      "_sourceId": "350",
       "sources": [
         "nowrun"
       ]
@@ -23242,6 +23165,26 @@
       "registrationUrl": "https://zuicool.com/event/88532",
       "_source": "zuicool-events",
       "_sourceId": "88532",
+      "sources": [
+        "zuicool"
+      ]
+    },
+    {
+      "id": "zc-79117",
+      "name": "2027中国银行武汉马拉松",
+      "date": "2027-03-21",
+      "city": "武汉",
+      "province": "湖北",
+      "distances": [
+        "full",
+        "half"
+      ],
+      "terrain": "flat",
+      "label": null,
+      "status": "open",
+      "registrationUrl": "https://zuicool.com/event/79117",
+      "_source": "zuicool-events",
+      "_sourceId": "79117",
       "sources": [
         "zuicool"
       ]
